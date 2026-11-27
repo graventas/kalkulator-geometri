@@ -5,7 +5,7 @@ import "fmt"
 func main() {
 
 	var pilihan int
-	var sisi float64
+	var sisi,panjang,lebar float64
 	var hasil float64
 	var ulang bool
 
@@ -17,11 +17,14 @@ func main() {
 		fmt.Println("3. Segi Tiga")
 		fmt.Println("4. Lingkaran")
 		fmt.Println("5. Keluar")
+		fmt.Println("=========================")
+		fmt.Print("pilih=")
 		fmt.Scan(&pilihan)
 		if pilihan == 1 {
 			fmt.Println("Masukan Sisi persegi dan pilihan mode")
 			fmt.Println("1. Luas")
 			fmt.Println("2. Keliling")
+			fmt.Print("Sisi,Pilihan=")
 			fmt.Scan(&sisi, &pilihan)
 			if pilihan == 1 {
 				hasil = sisi * sisi
@@ -33,6 +36,19 @@ func main() {
 			fmt.Println("hasil=", hasil)
 
 		} else if pilihan == 2 {
+			fmt.Println("Masukan Panjang dan Lebar persegi panjang dan pilihan mode")
+			fmt.Println("1. Luas")
+			fmt.Println("2. Keliling")
+			fmt.Print("Panjang, Lebar, Pilihan=")
+			fmt.Scan(&panjang,&lebar,&pilihan)
+			if pilihan == 1 {
+				hasil = panjang * lebar
+			} else if pilihan == 2 {
+				hasil= 2 * (panjang + lebar)
+			} else {
+				fmt.Println("pilih yang bener woi")
+			}
+			fmt.Println("hasil=", hasil)
 
 		} else if pilihan == 3 {
 			//isi rumus segitiga disini yan
