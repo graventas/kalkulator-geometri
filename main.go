@@ -35,9 +35,9 @@ func main() {
 		} else if pilihan == 2 {
 
 		} else if pilihan == 3 {
-
+			//isi rumus segitiga disini yan
 		} else if pilihan == 4 {
-
+			// isi rumus lingkaran disini yan
 		} else if pilihan == 5 {
 			ulang = false
 		} else {
