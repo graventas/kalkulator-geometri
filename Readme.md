@@ -2,33 +2,6 @@
 
 Aplikasi kalkulator geometri berbasis terminal yang dibuat menggunakan Go.
 
-## 🖥️ Preview
-
-```text
-$ go run main.go
-===KALKULATOR GEOMETRI===
-1. Persegi
-2. Persegi Panjang
-3. Segi Tiga
-4. Lingkaran
-5. Keluar
-1
-Masukan Sisi persegi dan pilihan mode
-1. Luas
-2. Keliling
-5 1
-hasil= 25
-===KALKULATOR GEOMETRI===
-1. Persegi
-2. Persegi Panjang
-3. Segi Tiga
-4. Lingkaran
-5. Keluar
-5
-```
-
-Pada contoh di atas, pengguna memilih persegi, lalu menghitung luas dengan sisi 5.
-
 ## ✨ Fitur
 
 - Menu kalkulator geometri interaktif di terminal

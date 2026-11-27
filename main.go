@@ -8,7 +8,11 @@ func main() {
 	var sisi,panjang,lebar float64
 	var hasil float64
 	var ulang bool
+	var nyala string
 
+	fmt.Print("nyalakan kalkulator? (y/n)")
+	fmt.Scan(&nyala)
+	if nyala == "y"{
 	ulang = true
 	for ulang == true {
 		fmt.Println("===KALKULATOR GEOMETRI===")
@@ -34,6 +38,8 @@ func main() {
 				fmt.Println("hanya pilih 1 atau 2")
 			}
 			fmt.Println("hasil=", hasil)
+			fmt.Print("balik kemenu? (y/n)")
+			fmt.Scan(&nyala)
 
 		} else if pilihan == 2 {
 			fmt.Println("Masukan Panjang dan Lebar persegi panjang dan pilihan mode")
@@ -49,6 +55,8 @@ func main() {
 				fmt.Println("pilih yang bener woi")
 			}
 			fmt.Println("hasil=", hasil)
+			fmt.Print("balik kemenu? (y/n)")
+			fmt.Scan(&nyala)
 
 		} else if pilihan == 3 {
 			//isi rumus segitiga disini yan
@@ -58,6 +66,10 @@ func main() {
 			ulang = false
 		} else {
 			fmt.Println("Pilihan tidak valid")
+			ulang = false
 		}
 	}
+} else {
+	fmt.Println("kalkulator mati")
+}
 }
