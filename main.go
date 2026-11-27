@@ -4,10 +4,8 @@ import "fmt"
 
 func main() {
 
-	var pilihan, operasi int
-	var sisi, panjang, lebar float64
-	var jariJari, alas, tinggi float64
-	var sisiA, sisiB, sisiC float64
+	var pilihan int
+	var sisi float64
 	var hasil float64
 	var ulang bool
 
