@@ -22,5 +22,5 @@ go run main.go
 
 **Kelompok [Nomor] – Tim Raket Nyamuk**
 
-- **Rayyan Musyaffa Alwi Zein / Ramyono** — `[NIM]`
+- **Rayyan Musyaffa Alwi Zein / Ramyono** — `103032630019`
 - **Jonathan Rafael Rori / graventas** — `103032600222`
