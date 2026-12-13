@@ -18,7 +18,7 @@ func main() {
 		fmt.Println("===KALKULATOR GEOMETRI===")
 		fmt.Println("1. Persegi")
 		fmt.Println("2. Persegi Panjang")
-		fmt.Println("3. Segi Tiga")
+		fmt.Println("3. Segitiga")
 		fmt.Println("4. Lingkaran")
 		fmt.Println("5. Keluar")
 		fmt.Println("=========================")
@@ -59,9 +59,47 @@ func main() {
 			fmt.Scan(&nyala)
 
 		} else if pilihan == 3 {
-			//isi rumus segitiga disini yan
+			fmt.Println("Masukan Jari Jari dan Lebar persegi panjang dan pilihan mode")
+			fmt.Println("1. Luas")
+			fmt.Println("2. Keliling")
+			fmt.Print("Pilihan=")
+			fmt.Scan(&pilihan)
+			if pilihan == 1 {
+				fmt.Println("Masukan Alas dan Tinggi Segitiga")
+				fmt.Scan(&alas,&tinggi)
+					hasil = 0.5 * alas * tinggi
+				
+			} else if pilihan == 2 
+			    fmt.Println("1. Segitiga sembarang")
+				fmt.Println("2. Segitiga sama sisi")
+				fmt.Println("3. Segitiga sama kaki")
+				
+			
+				
+			} else {
+				fmt.Println("pilih yang bener woi")
+			}
+			fmt.Println("hasil=", hasil)
+			fmt.Print("balik kemenu? (y/n)")
+			fmt.Scan(&nyala)
+
 		} else if pilihan == 4 {
-			// isi rumus lingkaran disini yan
+			fmt.Println("Masukan Panjang dan Lebar persegi panjang dan pilihan mode")
+			fmt.Println("1. Luas")
+			fmt.Println("2. Keliling")
+			fmt.Print("Jari Jari, Pilihan=")
+			fmt.Scan(&jarijari,&pilihan)
+			if pilihan == 1 {
+				hasil = 3.14 * (jarijari * jarijari)
+			} else if pilihan == 2 {
+				hasil= 2 * 3.14 * jarijari
+			} else {
+				fmt.Println("pilih yang bener woi")
+			}
+			fmt.Println("hasil=", hasil)
+			fmt.Print("balik kemenu? (y/n)")
+			fmt.Scan(&nyala)
+
 		} else if pilihan == 5 {
 			ulang = false
 		} else {
