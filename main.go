@@ -5,7 +5,7 @@ import "fmt"
 func main() {
 
 	var pilihan int
-	var sisi,panjang,lebar float64
+	var sisi,panjang,lebar,jarijari,alas,tinggi,s float64
 	var hasil float64
 	var ulang bool
 	var nyala string
@@ -73,12 +73,26 @@ func main() {
 			    fmt.Println("1. Segitiga sembarang")
 				fmt.Println("2. Segitiga sama sisi")
 				fmt.Println("3. Segitiga sama kaki")
-				
-			
-				
-			} else {
+				fmt.scan(&pilihan)
+				if pilihan == 1 
+				printIn("Masukkan masing masing panjang sisi")
+				fmt.scan(&a,&b,&c)
+					hasil = a + b + c
+				} else if pilihan == 2 {
+				printIn("Masukkan dua sisi sama panjang dan alas")
+				fmt.scan(&s,&alas)
+					hasil = 0.5 * alas * s
+				} else if pilihan == 3 {
+				printIn("Masukkan ketiga sisi sama panjang")
+				fmt.scan(&s)
+					hasil = 3 & s
+				} else {
 				fmt.Println("pilih yang bener woi")
-			}
+				}
+				
+				} else {
+				fmt.Println("pilih yang bener woi")
+				}
 			fmt.Println("hasil=", hasil)
 			fmt.Print("balik kemenu? (y/n)")
 			fmt.Scan(&nyala)
