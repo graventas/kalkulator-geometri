@@ -85,7 +85,7 @@ func main() {
 				} else if pilihan == 3 {
 				printIn("Masukkan ketiga sisi sama panjang")
 				fmt.scan(&s)
-					hasil = 3 & s
+					hasil = 3 * s
 				} else {
 				fmt.Println("pilih yang bener woi")
 				}
