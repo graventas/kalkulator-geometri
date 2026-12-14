@@ -7,8 +7,9 @@ Aplikasi kalkulator geometri berbasis terminal yang dibuat menggunakan Go.
 - Menu kalkulator geometri interaktif di terminal
 - Menghitung luas dan keliling persegi
 - Mengulang perhitungan sampai pengguna memilih keluar
-
-> Perhitungan persegi panjang, segitiga, dan lingkaran masih dalam pengembangan.
+- Menghitung luas dan keliling persegi panjang
+- Menghitung luas dan keliling berbagai jenis segitiga
+- Menghitung luas dan keliling lingkaran
 
 ## 🚀 Cara Menjalankan
 
