@@ -15,7 +15,7 @@ func main() {
 	if nyala == "y" || nyala == "Y" {
 		ulang = true
 		for ulang {
-			hasil = 0 // Reset hasil setiap kali mengulang menu
+			hasil = 0
 			fmt.Println("\n=== KALKULATOR GEOMETRI ===")
 			fmt.Println("1. Persegi")
 			fmt.Println("2. Persegi Panjang")
@@ -30,8 +30,10 @@ func main() {
 				fmt.Println("Masukkan Sisi persegi dan pilihan mode:")
 				fmt.Println("1. Luas")
 				fmt.Println("2. Keliling")
-				fmt.Print("Sisi, Pilihan = ")
-				fmt.Scan(&sisi, &pilihan)
+				fmt.Print("Pilihan = ")
+				fmt.Scan(&pilihan)
+				fmt.Print("Sisi = ")
+				fmt.Scan(&sisi)
 
 				if pilihan == 1 {
 					hasil = sisi * sisi
