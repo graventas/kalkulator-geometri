@@ -16,7 +16,7 @@ func main() {
 		ulang = true
 		for ulang {
 			hasil = 0
-			fmt.Println("\n=== KALKULATOR GEOMETRI ===")
+			fmt.Println("=== KALKULATOR GEOMETRI ===")
 			fmt.Println("1. Persegi")
 			fmt.Println("2. Persegi Panjang")
 			fmt.Println("3. Segitiga")
