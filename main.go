@@ -11,7 +11,7 @@ func main() {
 													//safe ai guys
 	fmt.Print("Nyalakan kalkulator? (y/n): ")
 	fmt.Scan(&nyala)
-													//no no ai slop
+
 	if nyala == "y" || nyala == "Y" {
 		ulang = true
 		for ulang {
