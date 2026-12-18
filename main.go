@@ -8,10 +8,10 @@ func main() {
 	var hasil float64
 	var ulang bool
 	var nyala string
-
+													//safe ai guys
 	fmt.Print("Nyalakan kalkulator? (y/n): ")
 	fmt.Scan(&nyala)
-
+													//no no ai slop
 	if nyala == "y" || nyala == "Y" {
 		ulang = true
 		for ulang {
@@ -34,7 +34,7 @@ func main() {
 				fmt.Scan(&pilihan)
 				fmt.Print("Sisi = ")
 				fmt.Scan(&sisi)
-
+				// jangan lupa edit kata asdos
 				if pilihan == 1 {
 					hasil = sisi * sisi
 				} else if pilihan == 2 {
@@ -42,7 +42,7 @@ func main() {
 				} else {
 					fmt.Println("Hanya pilih 1 atau 2")
 				}
-				fmt.Println("Hasil =", hasil)
+				fmt.Printf("Hasil = %v %c%c\n", hasil, HU, HA)
 
 			} else if pilihan == 2 {
 				fmt.Println("Masukkan Panjang, Lebar persegi panjang, dan pilihan mode:")
